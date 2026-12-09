@@ -33,6 +33,9 @@
                     <a href="projects.html" class="nav-link active">Projects</a>
                 </li>
                 <li class="nav-item">
+                    <a href="https://sadt-guide.netlify.app/" class="nav-link">Atlas</a>
+                </li>
+                <li class="nav-item">
                     <a href="index.html#news" class="nav-link">News</a>
                 </li>
             </ul>
@@ -90,6 +93,41 @@
                             </div>
                             <div class="project-links">
                                 <a href="https://github.com/DCBIA-OrthoLab/SlicerAutomatedDentalTools" class="btn-primary">Download Extension</a>
+                                <a href="https://sadt-guide.netlify.app/" class="btn-outline">Read the Atlas</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-detailed">
+                        <div class="project-image">
+                            <div class="image-placeholder">VISOR</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-status ongoing">Ongoing</span>
+                                <span class="project-type">Software Development</span>
+                            </div>
+                            <h3>VISOR: the Automated Dental Tools on a remote server</h3>
+                            <p class="project-description">VISOR runs the Automated Dental Tools on a server instead of inside 3D Slicer. Each tool keeps its own isolated environment, so tools whose dependencies conflict run side by side, and a laptop that cannot run a segmentation can still request one.</p>
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>One virtual environment, one lockfile and one generated descriptor per tool</li>
+                                    <li>A domain-agnostic HTTP server that runs each tool as a subprocess, without importing it</li>
+                                    <li>A 3D Slicer client whose panels are generated from the server's descriptors</li>
+                                    <li>Nothing to install and no model to download inside 3D Slicer</li>
+                                </ul>
+                            </div>
+                            <div class="project-tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">HTTP Server</span>
+                                <span class="tech-tag">3D Slicer</span>
+                                <span class="tech-tag">Deep Learning</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/DCBIA-OrthoLab/VISOR-serve" class="btn-primary">Access Code</a>
+                                <a href="https://github.com/DCBIA-OrthoLab/SlicerAutomatedDentalToolsRemote" class="btn-outline">Slicer Client</a>
+                                <a href="https://sadt-guide.netlify.app/en/guide/visor.html" class="btn-outline">Read the Guide</a>
                             </div>
                         </div>
                     </div>
@@ -133,7 +171,7 @@
                         </div>
                         <div class="project-content">
                             <div class="project-meta">
-                                <span class="project-status ongoing">Ongoing</span>
+                                <span class="project-status completed">Completed</span>
                                 <span class="project-type">Clinical Research</span>
                             </div>
                             <h3>Automated facial asymmetry classification using Machine Learning algorithms.</h3>
